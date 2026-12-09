@@ -5,8 +5,23 @@
     {
       "id": "transform-shared",
       "path": "runtime/transform-shared.js",
-      "byteLength": 44306,
-      "gitBlob": "24518621cb7816f8daee6bc67911a14bed74cac6"
+      "byteLength": 60773,
+      "gitBlob": "0ddb8b08b73f718b4f9eec76fcc132884a7f8789",
+      "rubyflamSource": {
+        "repository": "kinoko34077/rubyflam",
+        "commit": "83eedb94d860422b65a5dd33a1a61829ef62e028",
+        "files": {
+          "src/index.js": "9646aee7eb4469a7d45eedb978f16193eee05c8a",
+          "src/output.js": "7a6db3b7f7aa082870a1cd3327afcb471b4179f7",
+          "LICENSE": "5ea54cf9f6c829e7ac2d304eae0feef13877a50d",
+          "tools/build-classic.mjs": "b18a7c1de6d4dd16da5bf0d4fbf9ab7bff4261d5",
+          "package.json": "103a8b021cb027869275d36dc1941b1f43fc53e7"
+        },
+        "classic": {
+          "gitBlob": "41c1e33148e241a3be24e6b6e0b742e5f4911481",
+          "byteLength": 26518
+        }
+      }
     },
     {
       "id": "transform-engine",
